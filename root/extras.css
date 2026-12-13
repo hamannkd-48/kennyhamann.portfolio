@@ -27,7 +27,8 @@
 
     
     .brand h1 {line-height:1.4} /*to match index.html*/
-    .main-cc {display:flex;justify-content:center;min-height:75vh;}
+    .main-cc {display:flex;justify-content:center;min-height:75vh;
+            background:linear-gradient(to bottom, #87323c 70vh , #d5d0c7 200px);}
 
     @media (min-width:1600px){
         .right {margin-left:0px;}
@@ -50,10 +51,11 @@
 
 .testimonial-card {
     background-image: linear-gradient(135deg, var(--red), var(--lred));
+    /*background-color:#87323c;*/
     /*background: var(--glass);*/
     backdrop-filter: blur(10px);
     /*-webkit-backdrop-filter: blur(10px);*/
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    /*border: 1px solid rgba(255, 255, 255, 0.1);*/
     border-radius: 16px;
     padding: 32px;
     position: relative;
@@ -62,7 +64,7 @@
     flex-direction: column;
     justify-content: space-between;
     color:#dfeefb;
-    box-shadow: 0 6px 15px rgba(2, 6, 23, 0.6);
+    /*box-shadow: 0 6px 15px rgba(2, 6, 23, 0.6);*/
 }
 
 .testimonials-chunk {
